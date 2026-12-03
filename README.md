@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <!-- row-tech.svg is generated: bump the ?v= when you rebuild it, or browsers keep showing the cached copy -->
-  <img src="assets/row-tech.svg?v=2" width="779.25" alt="OpenCode, AWS, Terraform, DigitalOcean, Cloudflare, GitHub, VS Code, GitHub Copilot, Claude, DeepSeek, Hugging Face, LM Studio, Unsloth, Hermes Agent">
+  <!-- generated file: give it a new name whenever you rebuild it, browsers cache the path -->
+  <img src="assets/row-tech-2.svg" width="779.25" alt="OpenCode, AWS, Terraform, DigitalOcean, Cloudflare, GitHub, VS Code, GitHub Copilot, Claude, DeepSeek, Hugging Face, LM Studio, Unsloth, Hermes Agent">
 </p>
 
 ## 🤖 AI and agentic principles
