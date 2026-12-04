@@ -4,7 +4,7 @@
 - 🤖 Tinkering with local inference and agentic coding loops that keep the sensitive parts at home
 - 🌱 Going deeper on privacy-first architecture, and on making cheap models do expensive-looking work
 - 💬 Ask me about TypeScript, data modelling at scale, or release pipelines that don't keep you up at night
-- ⚡ Fast is a feature, and measured beats memorable
+- ⚡ Fast is a feature, and measured is a must
 
 ## 🧰 Technologies I work with
 
