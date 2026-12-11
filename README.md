@@ -28,7 +28,6 @@
 
 - I reproduce a problem before I fix it, measure before I optimise, and leave a test behind so it stays fixed.
 
----
 
 <div align="center">
 <sub>Everything I publish runs on a laptop first. Issues and pull requests are welcome.</sub>
