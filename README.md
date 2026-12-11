@@ -26,7 +26,7 @@
 
 ## 🧭 How I like to work
 
-> I reproduce a problem before I fix it, measure before I optimise, and leave a test behind so it stays fixed.
+I reproduce a problem before I fix it, measure before I optimise, and leave a test behind so it stays fixed.
 
 ---
 
