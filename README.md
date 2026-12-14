@@ -24,11 +24,6 @@
 - **Privacy by default**: prompts, logs and personal data staying on the machine they came from, which is usually the whole point
 - **Small tools**: Python and shell scripts that do one job, read easily, and don't need a platform to run
 
-## 🧭 How I like to work
-
-- I reproduce a problem before I fix it, measure before I optimise, and leave a test behind so it stays fixed.
-
-
 <div align="center">
 <sub>Everything I publish runs on a laptop first. Issues and pull requests are welcome.</sub>
 </div>
