@@ -1,29 +1,51 @@
-## 🙋 About me
+#### Hey, I'm Sebastian
 
-- 🔭 Building production web platforms end to end, from the data model and the API to the UI and the pipeline that ships them
-- 🤖 Tinkering with local inference and agentic loops that keep the sensitive parts at home
-- 🌱 Going deeper on privacy-first architecture, and on making cheap models do expensive-looking work
-- 💬 Ask me about TypeScript, data modelling at scale, or release pipelines that don't keep you up at night
-- ⚡ Fast is a feature, and measured is a must
+Software engineer building production web platforms and exploring
+the intersection of software engineering, AI and autonomous agents.
 
-## 🧰 Technologies I work with
+I care about performance, privacy, cost efficiency and building systems
+that are easy to understand, maintain and scale.
+
+#### What I'm working on
+
+- Building production web platforms, from data modelling to deployment.
+- Running and evaluating language models on consumer hardware.
+- Experimenting with multi-model agents and automated verification.
+- Exploring privacy-first architectures and efficient inference.
+- Optimising infrastructure and AI workloads for performance and cost.
+
+#### Technologies & tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,react,remix,docker,postgres,mongodb,nginx,githubactions,python,bash,apple,linux,git&perline=14" alt="TypeScript, Node.js, React, Remix, Docker, PostgreSQL, MongoDB, nginx, GitHub Actions, Python, Bash, macOS, Linux, Git">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,react,remix,docker,postgres,mongodb,nginx,githubactions,python,bash,apple,linux,git&perline=14" alt="TypeScript, Node.js, React, Remix, Docker, PostgreSQL, MongoDB, Nginx, GitHub Actions, Python, Bash, macOS, Linux, Git">
 </p>
 
 <p align="center">
-  <!-- generated file: give it a new name whenever you rebuild it, browsers cache the path -->
   <img src="assets/row-tech-2.svg" width="779.25" alt="OpenCode, AWS, Terraform, DigitalOcean, Cloudflare, GitHub, VS Code, GitHub Copilot, Claude, DeepSeek, Hugging Face, LM Studio, Unsloth, Hermes Agent">
 </p>
 
-## 🤖 AI and agentic principles
+#### How I approach AI
 
-- **Local inference**: running useful models on a laptop, watching memory, latency and heat instead of GPU hours
-- **Agentic loops**: a strong model writes the plan and the acceptance checks, cheap models do the implementation, and executable checks decide when a task is really done
-- **Privacy by default**: prompts, logs and personal data staying on the machine they came from, which is usually the whole point
-- **Small tools**: Python and shell scripts that do one job, read easily, and don't need a platform to run
+I'm interested in how much useful work small language models can
+accomplish with the right tools, context and verification mechanisms.
+
+- **Local-first inference** — Running models on everyday hardware while measuring memory usage, latency and thermal constraints.
+- **Model orchestration** — Stronger models plan, smaller models implement, and executable checks verify the results.
+- **Cost optimisation** — Balancing model capabilities, token consumption, inference costs and output quality across different workloads.
+- **Privacy by design** — Keeping sensitive data, prompts and logs on the devices where they originate.
+- **Small, composable tools** — Building lightweight utilities that are easy to inspect, extend and automate.
+
+#### Engineering principles
+
+- Keep complexity proportional to the problem.
+- Make correctness verifiable.
+- Measure before optimising.
+- Treat cost as a first-class architectural constraint.
+- Automate repetitive work.
+- Build for the people who will maintain it.
+
+---
 
 <div align="center">
-<sub>Everything I publish runs on a laptop first. Issues and pull requests are welcome.</sub>
+  <strong>Think big. Build efficiently. Measure everything.</strong>
 </div>
