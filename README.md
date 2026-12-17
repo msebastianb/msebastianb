@@ -1,38 +1,29 @@
 ### Hey, I'm Sebastian
 
 Software engineer building production web platforms and exploring
-the intersection of software engineering, AI and autonomous agents.
+how autonomous agents are reshaping software development.
 
-I care about performance, privacy, cost efficiency and building systems
-that are easy to understand, maintain and scale.
+I'm interested in system architecture, applied AI and the economics
+of computation. I care about building reliable, scalable systems
+with minimal complexity, resource consumption and operational overhead.
 
 ### What I'm working on
 
-- Building production web platforms, from data modelling to deployment.
-- Running and evaluating language models on consumer hardware.
-- Experimenting with multi-model agents and automated verification.
-- Exploring privacy-first architectures and efficient inference.
-- Optimising infrastructure and AI workloads for performance and cost.
-
-### How I approach AI
-
-I'm interested in how much useful work small language models can
-accomplish with the right tools, context and verification mechanisms.
-
-- **Local-first inference** — Running models on everyday hardware while measuring memory usage, latency and thermal constraints.
-- **Model orchestration** — Stronger models plan, smaller models implement, and executable checks verify the results.
-- **Cost optimisation** — Balancing model capabilities, token consumption, inference costs and output quality across different workloads.
-- **Privacy by design** — Keeping sensitive data, prompts and logs on the devices where they originate.
-- **Small, composable tools** — Building lightweight utilities that are easy to inspect, extend and automate.
+- Designing and shipping production web platforms end to end.
+- Building agentic workflows for planning, implementation and verification.
+- Exploring the capabilities of small language models on consumer hardware.
+- Developing privacy-first architectures with local and hybrid inference.
+- Optimising infrastructure, token consumption and cost per successful task.
+- Experimenting with autonomous development and continuous evaluation.
 
 ### Engineering principles
 
+- Make intent explicit and execution verifiable.
 - Keep complexity proportional to the problem.
-- Make correctness verifiable.
-- Measure before optimising.
-- Treat cost as a first-class architectural constraint.
-- Automate repetitive work.
-- Build for the people who will maintain it.
+- Design for human oversight and autonomous execution.
+- Treat cost, performance and privacy as architectural constraints.
+- Automate everything worth repeating.
+- Measure outcomes.
 
 ---
 
